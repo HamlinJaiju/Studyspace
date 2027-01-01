@@ -142,6 +142,23 @@ Interactive Swagger docs are available at **`http://127.0.0.1:8000/docs`** while
 | `POST` | `/api/overview` | Generates (or returns cached) exam-prep overview (`{ refresh }`) |
 
 ---
+## 📸 Application Screenshots
+
+### StudySpace Interface
+
+![StudySpace Screenshot 1](screenshots/rag1.png)
+
+### Chat Interface
+
+![StudySpace Screenshot 2](screenshots/rag2.png)
+
+### Document Overview
+
+![StudySpace Screenshot 3](screenshots/rag3.png)
+
+### Source Explorer
+
+![StudySpace Screenshot 4](screenshots/rag4.png)
 
 ## Getting Started
 

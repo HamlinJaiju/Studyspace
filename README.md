@@ -148,9 +148,11 @@ Interactive Swagger docs are available at **`http://127.0.0.1:8000/docs`** while
 
 ![StudySpace Screenshot 1](screenshots/rag1.png)
 
-### Chat Interface
+### Document Upload Workspace
 
-![StudySpace Screenshot 2](screenshots/rag2.png)
+Upload your PDF and PowerPoint study materials to StudySpace and build your personal AI-powered study workspace.
+
+![StudySpace Document Upload Workspace](screenshots/rag2.png)
 
 ### Document Overview
 
